@@ -1,0 +1,21 @@
+```
+# Audio and font assets (based on deleted files)
+src/assets/audio/
+src/assets/fonts/
+
+# Build artifacts and temporary files
+*.tmp
+*.log
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+```
